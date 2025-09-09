@@ -1,0 +1,377 @@
+
+    body{
+        background: #ffffff;
+        width: 1920px;
+        height: 6110px;
+        margin: 50px auto;
+        padding: 0;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+    .container {
+        display: flex;
+        justify-content: space-between;
+        width: 1320px;
+        margin-left: 300px;
+        margin-top: 31px;
+        flex-wrap:wrap;
+        gap: 30px;
+    }
+    .navbar {
+        width: 1320px;
+        display: flex;
+        justify-content: flex-start;
+        border-bottom: 1px solid #ddd;
+    }
+    .navbar .img1 {
+        width: 25px;
+        height: 25px;
+    }
+    .navbar .img2 {
+        width: 98px;
+        height: 34px;
+        margin-left: 570px;
+    }
+    .navbar .img3 {
+        width: 221px;
+        height: 25px;
+        margin-left: 400px;
+    }
+    .item {
+        width: 1320px;
+        height: 24px;
+        justify-content: space-between;
+        display: flex;
+    }
+    ul {
+        list-style-type: none;
+        margin-top: 20px;
+    }
+    header {
+        background-color: #1E28320D;
+        margin: 0;
+    }
+    .two-column {
+        display: flex;
+        width: 1320px;
+        text-align: space-between;
+        gap:10px;
+        margin-top: 50px;
+    }
+    .two-column .left {
+        flex: 2;
+    }
+    .two-column .right {
+        flex: 1;
+    }
+    .two-column .left img {
+        width: 223px;
+        height: 72px;
+        margin-top: 59px;
+    }
+    .two-column .right img {
+        width: 424px;
+        height: 542px;
+    }
+    h1 {
+        font-family: 'Roboto';
+        font-weight: 300;
+        font-size: 74px;
+        line-height: 55%;
+        letter-spacing: 0;
+        color: #000000;
+    }
+    p {
+        font-family: 'Roboto';
+        font-size: 30px;
+        line-height: 70px;
+        font-weight: 400;
+        color: #000000; 
+        word-spacing: 10px;
+        margin-top: 50px;
+    }
+   
+    .two-rowframe {
+        width: 1320px;
+        display: flex;
+    }
+    .left-frame img {
+        width: 132.34px;
+        height: 66.61px;
+    }
+    .right-frame img {
+        width: 195px;
+        height: 261.91px;
+        margin-left: 1590px;
+    }
+    .brand-logo {
+        margin-top: 50px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .brand-logo img {
+        width: 260px;
+        height: 70px;
+    }
+    .side-text {
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        margin-left: -62px;
+    }
+    
+    .product {
+        flex: 1;
+    }
+    .product img {
+        width :648px;
+        height: 648px;
+        margin-left: -50px;
+        object-fit: cover;
+        display: block;
+    }
+    .product-grid {
+        flex: 1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 15px;
+    }
+    .product-grid img {
+        width: 312px;
+        height: 312px;
+        display: block;
+    }
+    h2 {
+        font-family: 'Roboto';
+        font-weight: 500;
+        font-size: 50px;
+        line-height: 100%;
+        letter-spacing: 0;
+        margin-left: 342px;
+        margin-top: 50px;
+        color: #000000;
+    }
+    .navbar2 {
+        width: 1320px;
+        display: flex;
+        margin-top: 0;
+    }
+    h6 {
+        font-family: 'Open sans';
+        margin-top: 0;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 100%;
+    }
+    a {
+        margin: 0;
+        margin-left: 45px;
+        letter-spacing: 0;
+        color: #00000080;
+    }
+    .navbar2 img {
+        width: 92px;
+        height: 32px;
+        margin-left: 860px;
+    }
+    .d-flex {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        row-gap: 20px;
+        column-gap: 20px;
+    }
+    .box-model img {
+        width: 312px;
+        height: 400px;
+    }
+    h3 {
+        font-family: 'Open sans';
+        font-size: 16px;
+        font-weight: 600;
+    }
+    small {
+        font-size: 16px;
+        color: #00000080;
+    }
+    .price {
+        font-weight: bold;
+        margin-left: 150px;
+        color: #000000;
+        margin-top: 0;
+    }
+    .brand-banner {
+        margin-top: 50px;
+        width: 1920px;
+        height: 776px;
+    }
+    .zara {
+        background-image: url('./images/background.png');
+        background-size: cover;
+        background-position: center;
+        width: 1920px;
+        height: 776px;
+        display: flex;
+        flex-direction: column;
+        margin-top: 50px;
+        
+    }
+    .zara img {
+        width: 191px;
+        height: 81px;
+        margin-left: 1070px;
+        margin-top: -130px;
+    }
+    .zara-logo img {
+        width: 732px;
+        height: 309px;
+        margin-left: 1180px;
+        margin-top: 50px;
+    }
+    .zara p {
+        font-size: 26px;
+        font-family: 'Roboto';
+        margin-left: 1070px;
+        color: white;
+        font-weight: 400;
+        line-height: 40px;
+    }
+    .btn {
+        display: inline-block;
+        padding: 12px 25px;
+        background: white;
+        color: black;
+        text-decoration: none;
+        width: 237px;
+        font-size: 29px;
+        font-family: 'Roboto';
+        font-weight: 400;
+        border-radius: 4px;
+        transition: 0.3s;
+        margin-left: 1070px;
+        text-align: center;
+        cursor: pointer;
+    }
+    .btn:hover {
+        background: #FF6F61;
+        border: 1px solid white;
+    }
+    del { 
+        color: #FF6F61;
+    }
+    h4 {
+        font-family: 'Roboto';
+        font-weight: 500;
+        font-size: 50px;
+        line-height: 100%;
+        letter-spacing: 0;
+        margin-left: 492px;
+        margin-top: 50px;
+        color: #000000;
+    }
+   h5 {
+        font-family: 'Roboto';
+        font-weight: 500;
+        font-size: 50px;
+        line-height: 100%;
+        letter-spacing: 0;
+        margin-left: 150px;
+        margin-top: 50px;
+        color: #000000;
+    }
+     .box-model1 img {
+        width: 200px;
+        height: 200px;
+        margin-top: -50px;
+    }
+    form {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+     form input {
+        padding: 10px;
+        margin-left: 350px;
+        width: 500px;
+        border: 1px solid black;
+        border-radius: 10px;
+     }
+     form button {
+        padding: 10px 20px;
+        border: 1px solid black;
+        background: white;
+        color: black;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-left: 50px;
+     }
+     form button:hover {
+        background: #FF6F61;
+     }
+     footer {
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 100px;
+     }
+     footer img {
+        width: 180px;
+        height: 34px;
+     }
+     .footer-col {
+        flex: 1;
+     }
+     .footer-col p {
+        margin-top: 20px;
+        font-size: 16px;
+        line-height: 200%;
+        color: #00000080;
+        word-spacing: 0;
+     }
+     .footer-col b {
+        font-size: 16px;
+        font-weight: bold;
+        font-family: 'Roboto';
+     }
+     .footer-col ol {
+        margin-top: 30px;
+        list-style: none;
+        padding: 0;
+        text-decoration: none;
+        color: #333;
+        line-height: 100%;
+        font-size: 14px;
+        font-family: 'Roboto';
+     }
+     .social-icons {
+        display: flex;
+        column-gap: 30px ;
+     }
+     .social-icons img {
+        width: 25px;
+        height: 25px;
+     }
+     .bottom-bar {
+        background: #1E2832;
+        color:#ffffff;
+        display: flex;
+        padding: 15px;
+        margin-top: 100px;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 18px;
+        font-family: 'Roboto';
+        width: 1920px;
+        line-height: 200%;
+     }
+     .payment-icon img {
+        width: 283px;
+        height: 24px;
+     }
+     .scroll-top {
+        color:#ffffff;
+        font-size: 16px;
+        font-family: 'Roboto';
+     }
+    
